@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/0c461mgd49e63.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"catalogId","t":"d","k":"cat-storage-transport--dinnerware-storage-transport","s":["catalog","files"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"PywnFfXv5ZSth-gsF3fIt","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"ebBo4_dvMUa41sDqh8F_c","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
